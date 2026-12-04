@@ -1,0 +1,56 @@
+# Node.js / npm dependencies
+node_modules/
+.npm/
+
+# Logs and runtime artifacts
+logs/
+*.log
+npm-debug.log*
+*.pid
+*.seed
+*.pid.lock
+
+# Build output and test coverage
+dist/
+build/
+coverage/
+.nyc_output/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Local database files, dumps, and backups
+# (Keeps schema and query scripts such as SQL(SP).sql and display.sql tracked)
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+dump.sql
+*-dump.sql
+*_dump.sql
+*backup*.sql
+*.sql.bak
+*.sql.gz
+*.sql.zip
+backups/
+
+# Temporary and backup files
+tmp/
+temp/
+*.tmp
+*.bak
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
